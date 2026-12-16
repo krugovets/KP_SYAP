@@ -1,0 +1,59 @@
+.page { max-width: 1030px; margin-inline: auto; }
+.heading, .actions, .byline, .threadControls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+}
+.heading { justify-content: space-between; gap: 12px; }
+.heading h1 { margin-block: 0 12px; }
+.cta {
+  display: inline-block; padding: 9px 13px; border: 1px solid #cdb667; border-radius: 5px;
+  background: var(--accent); font-weight: 650; text-decoration: none;
+}
+.search { display: grid; gap: 6px; max-width: 480px; margin-block: 16px 22px; font-weight: 650; }
+.search input, .composer textarea {
+  min-width: 0; width: 100%; padding: 9px 10px; border: 1px solid #a6a090;
+  border-radius: 5px; background: #fff; color: inherit; font: inherit; font-weight: 400;
+}
+.communityList, .messages, .members { list-style: none; padding: 0; margin: 0; }
+.communityList li { display: flex; gap: 16px; padding-block: 14px; border-top: 1px solid var(--line); }
+.communityList li > div, .communityHeader > div { min-width: 0; overflow-wrap: anywhere; }
+.communityList p { margin: 0 0 5px; }
+.communityList a { font-size: 1.15rem; }
+.communityList .description { margin-top: 6px; }
+.communityImage { width: 82px; height: 82px; object-fit: cover; border-radius: 5px; flex-shrink: 0; }
+.communityHeader { display: flex; gap: 20px; margin-block: 16px; align-items: flex-start; }
+.communityHeader h1 { margin: 5px 0; }
+.communityHeader p { margin-block: 5px 10px; }
+.communityHeader .communityImage { width: 125px; height: 125px; }
+.description { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.controls { display: grid; gap: 8px; justify-items: start; margin-block: 12px; }
+.controls details { width: min(100%, 650px); }
+.communityLayout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 24px; }
+.members li { padding-block: 7px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.thread { max-width: 880px; min-width: 0; }
+.threadControls:empty { display: none; }
+.threadControls { margin-block: 0 8px; }
+.viewport {
+  min-height: 120px; max-height: clamp(260px, 52vh, 550px); overflow-y: auto; overflow-anchor: none;
+  border: 1px solid var(--line); border-radius: 6px; background: #fff;
+}
+.messages { display: grid; }
+.message, .ownMessage { padding: 11px 14px; border-bottom: 1px solid var(--line); }
+.ownMessage { background: var(--paper); border-inline-start: 3px solid var(--accent); padding-inline-start: 11px; }
+.message p, .ownMessage p { margin: 6px 0; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.byline { overflow-wrap: anywhere; }
+.byline time, .muted { color: var(--muted); font-size: .9rem; }
+.empty { padding: 12px 14px; margin: 0; color: var(--muted); }
+.textButton { color: #842c25; background: transparent; border: 0; min-height: 36px; padding: 4px; text-decoration: underline; }
+.composer { display: grid; gap: 8px; padding-block: 12px; }
+.composer label { font-weight: 650; }
+.composer textarea { resize: vertical; }
+.guestMessage { padding: 8px 0; }
+.checkbox input[type="checkbox"] { min-height: 0; width: auto; }
+.controls .checkbox { display: flex; align-items: center; gap: 8px; }
+
+@media (max-width: 650px) {
+  .communityLayout { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .communityHeader { gap: 12px; }
+  .communityHeader .communityImage { width: 72px; height: 72px; }
+  .communityList .communityImage { width: 64px; height: 64px; }
+}

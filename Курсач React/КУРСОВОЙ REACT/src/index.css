@@ -1,0 +1,19 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #252522;
+  background: #fff;
+  --paper: #fffcf2;
+  --highlight: #fff1bc;
+  --accent: #ebcb62;
+  --muted: #656257;
+  --line: #e7e3d8;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+a { color: inherit; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid #766014; outline-offset: 4px; }

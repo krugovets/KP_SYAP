@@ -1,0 +1,782 @@
+[
+  {
+    "id": "f1",
+    "title": "Формула-1",
+    "year": 2025,
+    "genres": [
+      "Драма",
+      "Боевик"
+    ],
+    "director": "Джозеф Косински",
+    "cast": [
+      "Брэд Питт",
+      "Дэмсон Идрис"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "F1",
+    "originalTitle": "F1",
+    "description": "Бывший гонщик возвращается в Формулу-1, чтобы помочь команде-аутсайдеру и поработать с её молодым пилотом.",
+    "kinopoiskId": 5003510,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10835644/e07d6e9d-ccea-4117-9f0a-e05dedd11d36/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/5003510/"
+  },
+  {
+    "id": "sinners",
+    "title": "Грешники",
+    "year": 2025,
+    "genres": [
+      "Ужасы",
+      "Драма"
+    ],
+    "director": "Райан Куглер",
+    "cast": [
+      "Майкл Б. Джордан",
+      "Хейли Стайнфелд"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "Sinners",
+    "originalTitle": "Sinners",
+    "description": "Братья возвращаются в родной город и открывают музыкальный клуб, где в первую же ночь сталкиваются с таинственной угрозой.",
+    "kinopoiskId": 5499518,
+    "rating": 6.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/4716873/fcb9a6e7-878c-4a5e-847f-467aeb715366/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/5499518/"
+  },
+  {
+    "id": "mickey-17",
+    "title": "Микки 17",
+    "year": 2025,
+    "genres": [
+      "Фантастика",
+      "Комедия"
+    ],
+    "director": "Пон Джун-хо",
+    "cast": [
+      "Роберт Паттинсон",
+      "Наоми Аки"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "Mickey 17",
+    "originalTitle": "Mickey 17",
+    "description": "Работник космической колонии выполняет смертельно опасные задания и узнаёт, что ему уже напечатали замену.",
+    "kinopoiskId": 1320476,
+    "rating": 6.8,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10768063/61b2d97a-382c-4766-83f0-90e420de2035/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/1320476/"
+  },
+  {
+    "id": "interstellar",
+    "title": "Интерстеллар",
+    "year": 2014,
+    "genres": [
+      "Фантастика",
+      "Драма"
+    ],
+    "director": "Кристофер Нолан",
+    "cast": [
+      "Мэттью Макконахи",
+      "Энн Хэтэуэй"
+    ],
+    "source": "seed",
+    "shelf": "popular",
+    "description": "Когда Земля становится непригодной для жизни, бывший пилот отправляется через червоточину на поиски нового дома для человечества.",
+    "englishTitle": "Interstellar",
+    "originalTitle": "Interstellar",
+    "kinopoiskId": 258687,
+    "rating": 8.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1600647/430042eb-ee69-4818-aed0-a312400a26bf/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/258687/"
+  },
+  {
+    "id": "arrival",
+    "title": "Прибытие",
+    "year": 2016,
+    "genres": [
+      "Фантастика",
+      "Драма"
+    ],
+    "director": "Дени Вильнёв",
+    "cast": [
+      "Эми Адамс",
+      "Джереми Реннер"
+    ],
+    "source": "seed",
+    "shelf": "popular",
+    "englishTitle": "Arrival",
+    "originalTitle": "Arrival",
+    "description": "Лингвист Луиза Бэнкс пытается понять язык пришельцев, пока страны мира спорят о том, как ответить на их появление.",
+    "kinopoiskId": 718811,
+    "rating": 7.6,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1900788/bb6366bb-5120-401c-80da-7be1ba6b25a1/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/718811/"
+  },
+  {
+    "id": "grand-budapest",
+    "title": "Отель «Гранд Будапешт»",
+    "year": 2014,
+    "genres": [
+      "Комедия",
+      "Приключения"
+    ],
+    "director": "Уэс Андерсон",
+    "cast": [
+      "Рэйф Файнс",
+      "Тони Револори"
+    ],
+    "source": "seed",
+    "shelf": "popular",
+    "englishTitle": "The Grand Budapest Hotel",
+    "originalTitle": "The Grand Budapest Hotel",
+    "description": "Консьерж отеля и его молодой помощник оказываются втянуты в историю с наследством и пропавшей картиной.",
+    "kinopoiskId": 683999,
+    "rating": 8,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1629390/ea08a062-81a9-46e9-a475-e49388216eea/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/683999/"
+  },
+  {
+    "id": "parasite",
+    "title": "Паразиты",
+    "year": 2019,
+    "genres": [
+      "Триллер",
+      "Драма"
+    ],
+    "director": "Пон Джун-хо",
+    "cast": [
+      "Сон Кан-хо",
+      "Чхве У-щик"
+    ],
+    "source": "seed",
+    "shelf": "popular",
+    "englishTitle": "Parasite",
+    "originalTitle": "기생충",
+    "description": "Члены семьи Ким по очереди находят работу в богатом доме, скрывая от хозяев своё родство.",
+    "kinopoiskId": 1043758,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/4303601/aae3a928-6465-4bed-9af4-16929a44fd79/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/1043758/"
+  },
+  {
+    "id": "whiplash",
+    "title": "Одержимость",
+    "year": 2014,
+    "genres": [
+      "Драма",
+      "Музыка"
+    ],
+    "director": "Дэмьен Шазелл",
+    "cast": [
+      "Майлз Теллер",
+      "Дж. К. Симмонс"
+    ],
+    "source": "seed",
+    "shelf": "popular",
+    "englishTitle": "Whiplash",
+    "originalTitle": "Whiplash",
+    "description": "Студент музыкальной школы пытается стать выдающимся барабанщиком под руководством требовательного преподавателя.",
+    "kinopoiskId": 725190,
+    "rating": 8.4,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/6201401/16af46be-bcfe-461e-af54-ff17b905b82e/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/725190/"
+  },
+  {
+    "id": "dune-part-two",
+    "title": "Дюна. Часть вторая",
+    "year": 2024,
+    "genres": [
+      "Фантастика",
+      "Приключения"
+    ],
+    "director": "Дени Вильнёв",
+    "cast": [
+      "Тимоти Шаламе",
+      "Зендея"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "Dune: Part Two",
+    "originalTitle": "Dune: Part Two",
+    "description": "Пол Атрейдес присоединяется к фременам и решает, какую роль сыграть в борьбе за Арракис.",
+    "kinopoiskId": 4540126,
+    "rating": 8.2,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10953618/20f20a76-e8d8-4b04-9041-1f044d87e55a/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/4540126/"
+  },
+  {
+    "id": "anora",
+    "title": "Анора",
+    "year": 2024,
+    "genres": [
+      "Драма",
+      "Комедия"
+    ],
+    "director": "Шон Бэйкер",
+    "cast": [
+      "Майки Мэдисон",
+      "Марк Эйдельштейн"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "Anora",
+    "originalTitle": "Anora",
+    "description": "Танцовщица из Бруклина выходит замуж за сына богатого россиянина, но семья молодожёна требует расторгнуть брак.",
+    "kinopoiskId": 5405057,
+    "rating": 6.4,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10953618/b7c8240b-e6e8-4b27-9d8e-0eada5dc50ac/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/5405057/"
+  },
+  {
+    "id": "the-wild-robot",
+    "title": "Дикий робот",
+    "year": 2024,
+    "genres": [
+      "Анимация",
+      "Приключения"
+    ],
+    "director": "Крис Сандерс",
+    "cast": [
+      "Лупита Нионго",
+      "Педро Паскаль"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "The Wild Robot",
+    "originalTitle": "The Wild Robot",
+    "description": "Робот оказывается на необитаемом острове, учится жить рядом с дикими животными и заботится о гусёнке.",
+    "kinopoiskId": 5457899,
+    "rating": 8.4,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10893610/39d6ce73-5ec5-443c-8173-d790c1088201/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/5457899/"
+  },
+  {
+    "id": "inside-out-two",
+    "title": "Головоломка 2",
+    "year": 2024,
+    "genres": [
+      "Анимация",
+      "Комедия"
+    ],
+    "director": "Келси Манн",
+    "cast": [
+      "Эми Полер",
+      "Майя Хоук"
+    ],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "Inside Out 2",
+    "originalTitle": "Inside Out 2",
+    "description": "Райли взрослеет, и знакомым эмоциям приходится уступить часть контроля новым обитателям её сознания.",
+    "kinopoiskId": 5102255,
+    "rating": 7.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/4486454/c0a739ce-0db7-4d4e-9fb3-30bb949e290a/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/5102255/"
+  },
+  {
+    "id": "flow",
+    "title": "Поток",
+    "year": 2024,
+    "genres": [
+      "Анимация",
+      "Приключения"
+    ],
+    "director": "Гинтс Зилбалодис",
+    "cast": [],
+    "source": "seed",
+    "shelf": "recent",
+    "englishTitle": "Flow",
+    "originalTitle": "Straume",
+    "description": "После наводнения чёрный кот находит убежище на лодке и учится ладить с другими животными.",
+    "kinopoiskId": 4502606,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/4486362/aaf8bd3c-4f54-4c03-aace-8029a208b406/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/4502606/"
+  },
+  {
+    "id": "inception",
+    "title": "Начало",
+    "year": 2010,
+    "genres": [
+      "Фантастика",
+      "Триллер"
+    ],
+    "director": "Кристофер Нолан",
+    "cast": [
+      "Леонардо Ди Каприо",
+      "Джозеф Гордон-Левитт"
+    ],
+    "source": "seed",
+    "englishTitle": "Inception",
+    "originalTitle": "Inception",
+    "description": "Специалист по проникновению в сны получает задание внушить человеку идею, которую тот должен принять за собственную.",
+    "kinopoiskId": 447301,
+    "rating": 8.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1629390/8ab9a119-dd74-44f0-baec-0629797483d7/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/447301/"
+  },
+  {
+    "id": "memento",
+    "title": "Помни",
+    "year": 2000,
+    "genres": [
+      "Триллер",
+      "Детектив"
+    ],
+    "director": "Кристофер Нолан",
+    "cast": [
+      "Гай Пирс",
+      "Кэрри-Энн Мосс"
+    ],
+    "source": "seed",
+    "englishTitle": "Memento",
+    "originalTitle": "Memento",
+    "description": "Мужчина с нарушением кратковременной памяти ищет убийцу жены, полагаясь на фотографии, записки и татуировки.",
+    "kinopoiskId": 335,
+    "rating": 7.9,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10768063/ea75b18d-8314-48c9-a12f-405c1d88d0cb/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/335/"
+  },
+  {
+    "id": "the-prestige",
+    "title": "Престиж",
+    "year": 2006,
+    "genres": [
+      "Драма",
+      "Детектив"
+    ],
+    "director": "Кристофер Нолан",
+    "cast": [
+      "Хью Джекман",
+      "Кристиан Бейл"
+    ],
+    "source": "seed",
+    "englishTitle": "The Prestige",
+    "originalTitle": "The Prestige",
+    "description": "Два иллюзиониста превращают профессиональное соперничество в борьбу за секрет невозможного трюка.",
+    "kinopoiskId": 195334,
+    "rating": 8.5,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1773646/0e1384ae-6367-4bba-9e5d-d91c6625371e/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/195334/"
+  },
+  {
+    "id": "blade-runner",
+    "title": "Бегущий по лезвию",
+    "year": 1982,
+    "genres": [
+      "Фантастика",
+      "Триллер"
+    ],
+    "director": "Ридли Скотт",
+    "cast": [
+      "Харрисон Форд",
+      "Рутгер Хауэр"
+    ],
+    "source": "seed",
+    "englishTitle": "Blade Runner",
+    "originalTitle": "Blade Runner",
+    "description": "Бывшему охотнику поручают разыскать группу беглых репликантов в Лос-Анджелесе будущего.",
+    "kinopoiskId": 403,
+    "rating": 7.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1629390/ffa0729b-8587-47e8-b4de-3f8a2c61e218/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/403/"
+  },
+  {
+    "id": "blade-runner-2049",
+    "title": "Бегущий по лезвию 2049",
+    "year": 2017,
+    "genres": [
+      "Фантастика",
+      "Детектив"
+    ],
+    "director": "Дени Вильнёв",
+    "cast": [
+      "Райан Гослинг",
+      "Харрисон Форд"
+    ],
+    "source": "seed",
+    "englishTitle": "Blade Runner 2049",
+    "originalTitle": "Blade Runner 2049",
+    "description": "Офицер К расследует находку, которая приводит его к исчезнувшему охотнику Рику Декарду.",
+    "kinopoiskId": 589290,
+    "rating": 7.8,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1898899/33dbf977-208f-448c-8726-d2fafdcced28/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/589290/"
+  },
+  {
+    "id": "alien",
+    "title": "Чужой",
+    "year": 1979,
+    "genres": [
+      "Фантастика",
+      "Ужасы"
+    ],
+    "director": "Ридли Скотт",
+    "cast": [
+      "Сигурни Уивер",
+      "Том Скерритт"
+    ],
+    "source": "seed",
+    "englishTitle": "Alien",
+    "originalTitle": "Alien",
+    "description": "Экипаж грузового корабля отвечает на неизвестный сигнал и привозит на борт опасное существо.",
+    "kinopoiskId": 386,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1704946/14af6019-b2fe-4e1e-bee5-334d9e472d94/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/386/"
+  },
+  {
+    "id": "the-martian",
+    "title": "Марсианин",
+    "year": 2015,
+    "genres": [
+      "Фантастика",
+      "Приключения"
+    ],
+    "director": "Ридли Скотт",
+    "cast": [
+      "Мэтт Деймон",
+      "Джессика Честейн"
+    ],
+    "source": "seed",
+    "englishTitle": "The Martian",
+    "originalTitle": "The Martian",
+    "description": "Астронавт, оставшийся на Марсе после эвакуации, использует научные знания, чтобы выжить до спасения.",
+    "kinopoiskId": 841700,
+    "rating": 7.8,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1900788/6f631486-e947-487d-94d6-41c2b5a8f5a0/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/841700/"
+  },
+  {
+    "id": "her",
+    "title": "Она",
+    "year": 2013,
+    "genres": [
+      "Фантастика",
+      "Мелодрама"
+    ],
+    "director": "Спайк Джонс",
+    "cast": [
+      "Хоакин Феникс",
+      "Скарлетт Йоханссон"
+    ],
+    "source": "seed",
+    "englishTitle": "Her",
+    "originalTitle": "Her",
+    "description": "Одинокий автор писем влюбляется в операционную систему, которая учится понимать людей.",
+    "kinopoiskId": 577488,
+    "rating": 7.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1599028/4a5f6a06-1415-4b3b-bc93-36163da7307d/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/577488/"
+  },
+  {
+    "id": "truman-show",
+    "title": "Шоу Трумана",
+    "year": 1998,
+    "genres": [
+      "Драма",
+      "Комедия"
+    ],
+    "director": "Питер Уир",
+    "cast": [
+      "Джим Керри",
+      "Лора Линни"
+    ],
+    "source": "seed",
+    "englishTitle": "The Truman Show",
+    "originalTitle": "The Truman Show",
+    "description": "Труман начинает замечать странности вокруг себя и пытается выяснить, кто управляет его привычным миром.",
+    "kinopoiskId": 4541,
+    "rating": 8.3,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/4483445/ceb4574e-4b3b-43bf-a217-770d95c8afea/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/4541/"
+  },
+  {
+    "id": "groundhog-day",
+    "title": "День сурка",
+    "year": 1993,
+    "genres": [
+      "Комедия",
+      "Мелодрама"
+    ],
+    "director": "Харольд Рамис",
+    "cast": [
+      "Билл Мюррей",
+      "Энди Макдауэлл"
+    ],
+    "source": "seed",
+    "englishTitle": "Groundhog Day",
+    "originalTitle": "Groundhog Day",
+    "description": "Телеведущий застревает в одном и том же дне в маленьком городе и ищет способ выбраться из временной петли.",
+    "kinopoiskId": 527,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1599028/ed4f90cb-188b-4cac-a41a-c175ff9b9e48/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/527/"
+  },
+  {
+    "id": "back-to-the-future",
+    "title": "Назад в будущее",
+    "year": 1985,
+    "genres": [
+      "Фантастика",
+      "Приключения"
+    ],
+    "director": "Роберт Земекис",
+    "cast": [
+      "Майкл Дж. Фокс",
+      "Кристофер Ллойд"
+    ],
+    "source": "seed",
+    "englishTitle": "Back to the Future",
+    "originalTitle": "Back to the Future",
+    "description": "Подросток отправляется в прошлое и случайно ставит под угрозу знакомство собственных родителей.",
+    "kinopoiskId": 476,
+    "rating": 8.6,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1599028/73cf2ed0-fd52-47a2-9e26-74104360786a/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/476/"
+  },
+  {
+    "id": "forrest-gump",
+    "title": "Форрест Гамп",
+    "year": 1994,
+    "genres": [
+      "Драма",
+      "Мелодрама"
+    ],
+    "director": "Роберт Земекис",
+    "cast": [
+      "Том Хэнкс",
+      "Робин Райт"
+    ],
+    "source": "seed",
+    "englishTitle": "Forrest Gump",
+    "originalTitle": "Forrest Gump",
+    "description": "Форрест рассказывает о жизни, в которой его личная история переплелась с важными событиями американского XX века.",
+    "kinopoiskId": 448,
+    "rating": 8.9,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1599028/3560b757-9b95-45ec-af8c-623972370f9d/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/448/"
+  },
+  {
+    "id": "catch-me-if-you-can",
+    "title": "Поймай меня, если сможешь",
+    "year": 2002,
+    "genres": [
+      "Драма",
+      "Криминал"
+    ],
+    "director": "Стивен Спилберг",
+    "cast": [
+      "Леонардо Ди Каприо",
+      "Том Хэнкс"
+    ],
+    "source": "seed",
+    "englishTitle": "Catch Me If You Can",
+    "originalTitle": "Catch Me If You Can",
+    "description": "Молодой мошенник выдаёт себя за людей разных профессий, пока его следы собирает агент ФБР.",
+    "kinopoiskId": 324,
+    "rating": 8.5,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1704946/e38dd6f9-610e-4c90-8540-dc48560cb9cc/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/324/"
+  },
+  {
+    "id": "jurassic-park",
+    "title": "Парк юрского периода",
+    "year": 1993,
+    "genres": [
+      "Фантастика",
+      "Приключения"
+    ],
+    "director": "Стивен Спилберг",
+    "cast": [
+      "Сэм Нилл",
+      "Лора Дерн"
+    ],
+    "source": "seed",
+    "englishTitle": "Jurassic Park",
+    "originalTitle": "Jurassic Park",
+    "description": "Посетители парка с ожившими динозаврами становятся заложниками испытания, когда система безопасности выходит из строя.",
+    "kinopoiskId": 7121,
+    "rating": 7.8,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1599028/0d072841-8c4d-40ac-82bc-36e743ef49f5/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/7121/"
+  },
+  {
+    "id": "spirited-away",
+    "title": "Унесённые призраками",
+    "year": 2001,
+    "genres": [
+      "Анимация",
+      "Фэнтези"
+    ],
+    "director": "Хаяо Миядзаки",
+    "cast": [
+      "Руми Хиираги",
+      "Мию Ирино"
+    ],
+    "source": "seed",
+    "englishTitle": "Spirited Away",
+    "originalTitle": "千と千尋の神隠し",
+    "description": "Тихиро попадает в мир духов и устраивается работать в купальню, чтобы спасти родителей.",
+    "kinopoiskId": 370,
+    "rating": 8.6,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10768063/17cbf840-f31c-4a38-a154-1fac185d5985/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/370/"
+  },
+  {
+    "id": "totoro",
+    "title": "Мой сосед Тоторо",
+    "year": 1988,
+    "genres": [
+      "Анимация",
+      "Фэнтези"
+    ],
+    "director": "Хаяо Миядзаки",
+    "cast": [
+      "Норико Хидака",
+      "Тика Сакамото"
+    ],
+    "source": "seed",
+    "englishTitle": "My Neighbor Totoro",
+    "originalTitle": "となりのトトロ",
+    "description": "Две сестры переезжают в деревню и знакомятся с загадочными существами из соседнего леса.",
+    "kinopoiskId": 8221,
+    "rating": 8.3,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10703959/507d8d5c-87e0-4b2e-8da3-e699976ab1cf/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/8221/"
+  },
+  {
+    "id": "princess-mononoke",
+    "title": "Принцесса Мононоке",
+    "year": 1997,
+    "genres": [
+      "Анимация",
+      "Фэнтези"
+    ],
+    "director": "Хаяо Миядзаки",
+    "cast": [
+      "Ёдзи Мацуда",
+      "Юрико Исида"
+    ],
+    "source": "seed",
+    "englishTitle": "Princess Mononoke",
+    "originalTitle": "もののけ姫",
+    "description": "Проклятый воин ищет исцеление и оказывается между людьми и духами леса, которые спорят за право жить на одной земле.",
+    "kinopoiskId": 441,
+    "rating": 8.3,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10768063/bc582ebd-2317-4b74-9bd4-68c4efbe3255/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/441/"
+  },
+  {
+    "id": "ratatouille",
+    "title": "Рататуй",
+    "year": 2007,
+    "genres": [
+      "Анимация",
+      "Комедия"
+    ],
+    "director": "Брэд Бёрд",
+    "cast": [
+      "Пэттон Освальт",
+      "Лу Романо"
+    ],
+    "source": "seed",
+    "englishTitle": "Ratatouille",
+    "originalTitle": "Ratatouille",
+    "description": "Крыса по имени Реми мечтает готовить и находит неожиданного помощника в парижском ресторане.",
+    "kinopoiskId": 89514,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1773646/894f7e3c-cedf-4e5c-946a-9021efdf17dd/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/89514/"
+  },
+  {
+    "id": "wall-e",
+    "title": "ВАЛЛ·И",
+    "year": 2008,
+    "genres": [
+      "Анимация",
+      "Фантастика"
+    ],
+    "director": "Эндрю Стэнтон",
+    "cast": [
+      "Бен Бёртт",
+      "Элисса Найт"
+    ],
+    "source": "seed",
+    "englishTitle": "WALL·E",
+    "originalTitle": "WALL·E",
+    "description": "Робот, оставшийся убирать опустевшую Землю, встречает исследовательницу ЕВУ и отправляется вслед за ней в космос.",
+    "kinopoiskId": 279102,
+    "rating": 8.4,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1946459/146b1b20-347b-4b6a-98c8-fdc2c75495cb/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/279102/"
+  },
+  {
+    "id": "coco",
+    "title": "Тайна Коко",
+    "year": 2017,
+    "genres": [
+      "Анимация",
+      "Приключения"
+    ],
+    "director": "Ли Анкрич",
+    "cast": [
+      "Энтони Гонсалес",
+      "Гаэль Гарсиа Берналь"
+    ],
+    "source": "seed",
+    "englishTitle": "Coco",
+    "originalTitle": "Coco",
+    "description": "Мальчик, мечтающий заниматься музыкой, попадает в мир мёртвых и узнаёт историю своей семьи.",
+    "kinopoiskId": 679486,
+    "rating": 8.7,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/1946459/6e11a16e-c9e7-491f-9162-01098a7d8dd9/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/679486/"
+  },
+  {
+    "id": "la-la-land",
+    "title": "Ла-Ла Ленд",
+    "year": 2016,
+    "genres": [
+      "Мелодрама",
+      "Музыка"
+    ],
+    "director": "Дэмьен Шазелл",
+    "cast": [
+      "Эмма Стоун",
+      "Райан Гослинг"
+    ],
+    "source": "seed",
+    "englishTitle": "La La Land",
+    "originalTitle": "La La Land",
+    "description": "Начинающая актриса и джазовый музыкант знакомятся в Лос-Анджелесе и пытаются совместить отношения с мечтами о карьере.",
+    "kinopoiskId": 841081,
+    "rating": 8,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/10835644/7e786437-eada-4d23-baea-f3a5ebf57e06/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/841081/"
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Оппенгеймер",
+    "year": 2023,
+    "genres": [
+      "Драма",
+      "История"
+    ],
+    "director": "Кристофер Нолан",
+    "cast": [
+      "Киллиан Мёрфи",
+      "Эмили Блант"
+    ],
+    "source": "seed",
+    "englishTitle": "Oppenheimer",
+    "originalTitle": "Oppenheimer",
+    "description": "Физик Роберт Оппенгеймер возглавляет разработку атомной бомбы и сталкивается с последствиями своего участия в проекте.",
+    "kinopoiskId": 4664634,
+    "rating": 8.1,
+    "posterUrl": "/api/kinopoisk/images/get-kinopoisk-image/4486454/c5292109-642c-4ab0-894a-cc304e1bcec4/x1000",
+    "posterCreditUrl": "https://www.kinopoisk.ru/film/4664634/"
+  }
+]
